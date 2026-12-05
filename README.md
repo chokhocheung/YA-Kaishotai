@@ -8,13 +8,13 @@ Fontworks將Klee One字體開源後，網絡上逐漸有不同的字體愛好者
 它們的設計各有側重點。其中，我特別喜歡「舊字形」，[霞鶩文楷TC](https://github.com/lxgw/LxgwWenKaiTC) 和 [Y式筆書體](https://github.com/Steve-Yuu/YshiPen-Shuti) 都很美，但還是有點（我主觀地覺得）不足之處，例如：
 
 - 霞鶩文楷TC：
-  - 將 Unicode 中事實分離但可被認同的異碼字進行了字圖合併（如「真」歸併到「眞」、「為」歸併到「爲」、「緒」歸併到「緖」等）
+  - 將 Unicode 中事實分離但可被認同的異碼字進行了字圖合併（如「真」歸併到「眞」、「為」歸併到「爲」、「緒」歸併到「緖」等），導致無法區分。
   - 草花頭作兩十連接之形
 - Y式筆書體：
   - 同樣對異碼字進行了字圖合併
   - 有些字形「舊」得過了頭，例如：
-    - 把「於」字左下的兩頓點跟隨「冬」字那樣改成「冫」
-    - 把「並」字下部改成像「虛」字的下部。
+    - 把「於」字左下的兩頓點跟隨「冬」字那樣改成「冫」。實際上，兩個部件的來源並不相同。
+    - 把「並」字下部改成像「虛」字的下部。實際上，兩個部件的來源並不相同。
     - 把「𤇾」（如「榮」字）的簡體寫法的上部改成兩十的草花頭，令它與真正的草花頭不能區分。
   - 有些字形對香港人而言（其實只得我如似覺得？）不太目安，例如「黃」字中間從「田」不從「由」。
 
@@ -22,8 +22,7 @@ Fontworks將Klee One字體開源後，網絡上逐漸有不同的字體愛好者
 
 另一款（**Y**et-**A**nother）**楷書**字**體**，就此產生。
 
-"**YA**"在**港式**日文中可解作「一」。（不要質疑，香港有一間著名的連鎖日式百貨公司的名稱裏也有這個 YA/一
- 的。）
+"**YA**"在**港式**日文中可解作「一」。（不要質疑，香港有一間著名的連鎖日式百貨公司的名稱裏也有這個 YA/一 的。）
  
 壹即是一，一即是壹，壹不異一，一不異壹。
 
@@ -60,3 +59,4 @@ TODO
 - [ItMarki](https://github.com/ItMarki)：提供部份字形的[芫茜雅楷](https://github.com/ItMarki/jyunsaikaai)
 - [unifan](https://github.com/821869798)：提供字體裁剪工具 [FontSubset](https://github.com/821869798/fontsubset)
 - [nowar-fonts](https://github.com/nowar-fonts/Warcraft-Font-Merger)：提供魔獸世界字體合併/補全工具 [Warcraft-Font-Merger](https://github.com/nowar-fonts/Warcraft-Font-Merger)
+- [漢典](https://zdic.net)：提供 [漢字部件索引工具](https://zdic.net/zd/hanseeker)
