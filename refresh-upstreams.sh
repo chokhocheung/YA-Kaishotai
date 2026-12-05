@@ -68,7 +68,7 @@ if [ ! -f "Source-Fonts/Source-Font-Versions.txt" ]; then
   touch Source-Fonts/Source-Font-Versions.txt
 fi
 
-diff Source-Fonts/Source-Font-Versions.txt work/Source-Font-Versions.txt |
+diff ./Source-Font-Versions.txt work/Source-Font-Versions.txt |
   grep '>' | cut -d' ' -f2- > work/Download-Fonts.txt
 
 if [ "$1" == '--check-only' ]; then 
@@ -97,5 +97,5 @@ elif [ "$1" == '--download' ]; then
 
   done
   
-  mv work/Source-Font-Versions.txt Source-Fonts/
+  mv work/Source-Font-Versions.txt ./
 fi
